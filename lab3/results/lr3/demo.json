@@ -1,0 +1,3987 @@
+{
+  "fifo": {
+    "configuration": {
+      "seed": 42,
+      "mechanism": "centralized",
+      "parameters": {
+        "warehouses": [
+          {
+            "id": "W1",
+            "node": 0,
+            "slots": 1,
+            "loading_minutes": 6
+          }
+        ],
+        "couriers": [
+          {
+            "id": "C1",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C2",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C3",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C4",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C5",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C6",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          }
+        ],
+        "order_count": 6,
+        "arrival_interval": 25,
+        "batch_size": 8,
+        "deadline_min": 35,
+        "deadline_max": 140,
+        "max_weight": 6,
+        "service_minutes": 1
+      },
+      "input_hash": "fa17193d4fe7ee9a9e3529dae48137728af3fcd0b536383099e9c9144a9bab33",
+      "policy": "fifo",
+      "bypass_limit": 2
+    },
+    "snapshot": {
+      "time": 42,
+      "finished": true,
+      "mechanism": "centralized",
+      "orders": [
+        {
+          "id": "O1",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 100,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C1",
+          "delivered_at": 12,
+          "loading_requested_at": 1,
+          "loading_started_at": 2,
+          "bypasses": 0
+        },
+        {
+          "id": "O2",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 14,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C2",
+          "delivered_at": 18,
+          "loading_requested_at": 1,
+          "loading_started_at": 8,
+          "bypasses": 0
+        },
+        {
+          "id": "O3",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 20,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C3",
+          "delivered_at": 24,
+          "loading_requested_at": 1,
+          "loading_started_at": 14,
+          "bypasses": 0
+        },
+        {
+          "id": "O4",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 26,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C4",
+          "delivered_at": 30,
+          "loading_requested_at": 1,
+          "loading_started_at": 20,
+          "bypasses": 0
+        },
+        {
+          "id": "O5",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 32,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C5",
+          "delivered_at": 36,
+          "loading_requested_at": 1,
+          "loading_started_at": 26,
+          "bypasses": 0
+        },
+        {
+          "id": "O6",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 38,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C6",
+          "delivered_at": 42,
+          "loading_requested_at": 1,
+          "loading_started_at": 32,
+          "bypasses": 0
+        }
+      ],
+      "couriers": [
+        {
+          "id": "C1",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 12,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C2",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 18,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C3",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 24,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C4",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 30,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C5",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 36,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C6",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 42,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        }
+      ],
+      "warehouses": [
+        {
+          "id": "W1",
+          "node": 0,
+          "queue": [],
+          "active": {},
+          "slots": 1,
+          "loading_minutes": 6
+        }
+      ],
+      "metrics": {
+        "delivered": 6,
+        "total": 6,
+        "on_time": 1,
+        "late": 5,
+        "on_time_percent": 16.666666666666668,
+        "completion_time": 42,
+        "mean_delivery_time": 27.0,
+        "mean_lateness": 3.3333333333333335,
+        "loading_wait": 16.0,
+        "distance": 5.04,
+        "messages": 48,
+        "coordination_messages": 18,
+        "wire_bytes": 7111,
+        "coordination_bytes": 3121,
+        "evaluations": 36,
+        "allocation_rounds": 1,
+        "active": 0,
+        "waiting": 0,
+        "policy": "fifo",
+        "bypass_limit": 2,
+        "wait_p95": 31,
+        "wait_max": 31,
+        "bypass_max": 0,
+        "bypass_exceeded": 0,
+        "conflicts": 5,
+        "negotiation_messages": 0,
+        "agreements": 0,
+        "arbitrations": 0,
+        "protected_grants": 0,
+        "constraint_violations": 0,
+        "invariant_checks": 42
+      },
+      "policy": "fifo",
+      "bypass_limit": 2
+    },
+    "messages": [
+      {
+        "id": 1,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C1",
+        "type": "TASK_OFFER",
+        "order_id": "O1",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O1",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 100,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 2,
+        "time": 1,
+        "from": "C1",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O1",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 3,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C1",
+        "type": "TASK_COMMIT",
+        "order_id": "O1",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 4,
+        "time": 1,
+        "from": "C1",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O1",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 5,
+        "time": 1,
+        "from": "W1",
+        "to": "C1",
+        "type": "QUEUED",
+        "order_id": "O1",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 6,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C2",
+        "type": "TASK_OFFER",
+        "order_id": "O2",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O2",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 14,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 7,
+        "time": 1,
+        "from": "C2",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O2",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 8,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C2",
+        "type": "TASK_COMMIT",
+        "order_id": "O2",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 9,
+        "time": 1,
+        "from": "C2",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O2",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 10,
+        "time": 1,
+        "from": "W1",
+        "to": "C2",
+        "type": "QUEUED",
+        "order_id": "O2",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 11,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C3",
+        "type": "TASK_OFFER",
+        "order_id": "O3",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O3",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 20,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 12,
+        "time": 1,
+        "from": "C3",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O3",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 13,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C3",
+        "type": "TASK_COMMIT",
+        "order_id": "O3",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 14,
+        "time": 1,
+        "from": "C3",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O3",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 15,
+        "time": 1,
+        "from": "W1",
+        "to": "C3",
+        "type": "QUEUED",
+        "order_id": "O3",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 16,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C4",
+        "type": "TASK_OFFER",
+        "order_id": "O4",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O4",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 26,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 17,
+        "time": 1,
+        "from": "C4",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O4",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 18,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C4",
+        "type": "TASK_COMMIT",
+        "order_id": "O4",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 19,
+        "time": 1,
+        "from": "C4",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O4",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 20,
+        "time": 1,
+        "from": "W1",
+        "to": "C4",
+        "type": "QUEUED",
+        "order_id": "O4",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 21,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C5",
+        "type": "TASK_OFFER",
+        "order_id": "O5",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O5",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 32,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 22,
+        "time": 1,
+        "from": "C5",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O5",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 23,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C5",
+        "type": "TASK_COMMIT",
+        "order_id": "O5",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 24,
+        "time": 1,
+        "from": "C5",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O5",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 25,
+        "time": 1,
+        "from": "W1",
+        "to": "C5",
+        "type": "QUEUED",
+        "order_id": "O5",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 26,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C6",
+        "type": "TASK_OFFER",
+        "order_id": "O6",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O6",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 38,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 27,
+        "time": 1,
+        "from": "C6",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O6",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 28,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C6",
+        "type": "TASK_COMMIT",
+        "order_id": "O6",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 29,
+        "time": 1,
+        "from": "C6",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O6",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 30,
+        "time": 1,
+        "from": "W1",
+        "to": "C6",
+        "type": "QUEUED",
+        "order_id": "O6",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 31,
+        "time": 2,
+        "from": "W1",
+        "to": "C1",
+        "type": "LOAD_START",
+        "order_id": "O1",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 32,
+        "time": 8,
+        "from": "W1",
+        "to": "C1",
+        "type": "LOAD_DONE",
+        "order_id": "O1",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 33,
+        "time": 8,
+        "from": "W1",
+        "to": "C2",
+        "type": "LOAD_START",
+        "order_id": "O2",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 34,
+        "time": 12,
+        "from": "C1",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O1",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 35,
+        "time": 14,
+        "from": "W1",
+        "to": "C2",
+        "type": "LOAD_DONE",
+        "order_id": "O2",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 36,
+        "time": 14,
+        "from": "W1",
+        "to": "C3",
+        "type": "LOAD_START",
+        "order_id": "O3",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 37,
+        "time": 18,
+        "from": "C2",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O2",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 38,
+        "time": 20,
+        "from": "W1",
+        "to": "C3",
+        "type": "LOAD_DONE",
+        "order_id": "O3",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 39,
+        "time": 20,
+        "from": "W1",
+        "to": "C4",
+        "type": "LOAD_START",
+        "order_id": "O4",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 40,
+        "time": 24,
+        "from": "C3",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O3",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 41,
+        "time": 26,
+        "from": "W1",
+        "to": "C4",
+        "type": "LOAD_DONE",
+        "order_id": "O4",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 42,
+        "time": 26,
+        "from": "W1",
+        "to": "C5",
+        "type": "LOAD_START",
+        "order_id": "O5",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 43,
+        "time": 30,
+        "from": "C4",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O4",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 44,
+        "time": 32,
+        "from": "W1",
+        "to": "C5",
+        "type": "LOAD_DONE",
+        "order_id": "O5",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 45,
+        "time": 32,
+        "from": "W1",
+        "to": "C6",
+        "type": "LOAD_START",
+        "order_id": "O6",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 46,
+        "time": 36,
+        "from": "C5",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O5",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 47,
+        "time": 38,
+        "from": "W1",
+        "to": "C6",
+        "type": "LOAD_DONE",
+        "order_id": "O6",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 48,
+        "time": 42,
+        "from": "C6",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O6",
+        "text": "Заказ передан",
+        "data": {}
+      }
+    ],
+    "assignments": [
+      {
+        "time": 1,
+        "courier": "C1",
+        "order": "O1"
+      },
+      {
+        "time": 1,
+        "courier": "C2",
+        "order": "O2"
+      },
+      {
+        "time": 1,
+        "courier": "C3",
+        "order": "O3"
+      },
+      {
+        "time": 1,
+        "courier": "C4",
+        "order": "O4"
+      },
+      {
+        "time": 1,
+        "courier": "C5",
+        "order": "O5"
+      },
+      {
+        "time": 1,
+        "courier": "C6",
+        "order": "O6"
+      }
+    ],
+    "events": [
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O1"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O2"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O3"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O4"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O5"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O6"
+      }
+    ],
+    "decisions": [
+      {
+        "time": 2,
+        "warehouse": "W1",
+        "round": 1,
+        "queue": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "chosen": "C1",
+        "reason": "fifo",
+        "slack": 88,
+        "bids": {},
+        "replies": {}
+      },
+      {
+        "time": 8,
+        "warehouse": "W1",
+        "round": 2,
+        "queue": [
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "chosen": "C2",
+        "reason": "fifo",
+        "slack": -4,
+        "bids": {},
+        "replies": {}
+      },
+      {
+        "time": 14,
+        "warehouse": "W1",
+        "round": 3,
+        "queue": [
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "chosen": "C3",
+        "reason": "fifo",
+        "slack": -4,
+        "bids": {},
+        "replies": {}
+      },
+      {
+        "time": 20,
+        "warehouse": "W1",
+        "round": 4,
+        "queue": [
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "chosen": "C4",
+        "reason": "fifo",
+        "slack": -4,
+        "bids": {},
+        "replies": {}
+      },
+      {
+        "time": 26,
+        "warehouse": "W1",
+        "round": 5,
+        "queue": [
+          "C5",
+          "C6"
+        ],
+        "chosen": "C5",
+        "reason": "fifo",
+        "slack": -4,
+        "bids": {},
+        "replies": {}
+      },
+      {
+        "time": 32,
+        "warehouse": "W1",
+        "round": 6,
+        "queue": [
+          "C6"
+        ],
+        "chosen": "C6",
+        "reason": "fifo",
+        "slack": -4,
+        "bids": {},
+        "replies": {}
+      }
+    ],
+    "loading_intervals": [
+      {
+        "warehouse": "W1",
+        "courier": "C1",
+        "order": "O1",
+        "start": 2,
+        "end": 8
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C2",
+        "order": "O2",
+        "start": 8,
+        "end": 14
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C3",
+        "order": "O3",
+        "start": 14,
+        "end": 20
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C4",
+        "order": "O4",
+        "start": 20,
+        "end": 26
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C5",
+        "order": "O5",
+        "start": 26,
+        "end": 32
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C6",
+        "order": "O6",
+        "start": 32,
+        "end": 38
+      }
+    ]
+  },
+  "urgency": {
+    "configuration": {
+      "seed": 42,
+      "mechanism": "centralized",
+      "parameters": {
+        "warehouses": [
+          {
+            "id": "W1",
+            "node": 0,
+            "slots": 1,
+            "loading_minutes": 6
+          }
+        ],
+        "couriers": [
+          {
+            "id": "C1",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C2",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C3",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C4",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C5",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C6",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          }
+        ],
+        "order_count": 6,
+        "arrival_interval": 25,
+        "batch_size": 8,
+        "deadline_min": 35,
+        "deadline_max": 140,
+        "max_weight": 6,
+        "service_minutes": 1
+      },
+      "input_hash": "fa17193d4fe7ee9a9e3529dae48137728af3fcd0b536383099e9c9144a9bab33",
+      "policy": "urgency",
+      "bypass_limit": 2
+    },
+    "snapshot": {
+      "time": 42,
+      "finished": true,
+      "mechanism": "centralized",
+      "orders": [
+        {
+          "id": "O1",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 100,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C1",
+          "delivered_at": 42,
+          "loading_requested_at": 1,
+          "loading_started_at": 32,
+          "bypasses": 5
+        },
+        {
+          "id": "O2",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 14,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C2",
+          "delivered_at": 12,
+          "loading_requested_at": 1,
+          "loading_started_at": 2,
+          "bypasses": 0
+        },
+        {
+          "id": "O3",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 20,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C3",
+          "delivered_at": 18,
+          "loading_requested_at": 1,
+          "loading_started_at": 8,
+          "bypasses": 0
+        },
+        {
+          "id": "O4",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 26,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C4",
+          "delivered_at": 24,
+          "loading_requested_at": 1,
+          "loading_started_at": 14,
+          "bypasses": 0
+        },
+        {
+          "id": "O5",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 32,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C5",
+          "delivered_at": 30,
+          "loading_requested_at": 1,
+          "loading_started_at": 20,
+          "bypasses": 0
+        },
+        {
+          "id": "O6",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 38,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C6",
+          "delivered_at": 36,
+          "loading_requested_at": 1,
+          "loading_started_at": 26,
+          "bypasses": 0
+        }
+      ],
+      "couriers": [
+        {
+          "id": "C1",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 42,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C2",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 12,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C3",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 18,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C4",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 24,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C5",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 30,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C6",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 36,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        }
+      ],
+      "warehouses": [
+        {
+          "id": "W1",
+          "node": 0,
+          "queue": [],
+          "active": {},
+          "slots": 1,
+          "loading_minutes": 6
+        }
+      ],
+      "metrics": {
+        "delivered": 6,
+        "total": 6,
+        "on_time": 6,
+        "late": 0,
+        "on_time_percent": 100.0,
+        "completion_time": 42,
+        "mean_delivery_time": 27.0,
+        "mean_lateness": 0.0,
+        "loading_wait": 16.0,
+        "distance": 5.04,
+        "messages": 48,
+        "coordination_messages": 18,
+        "wire_bytes": 7111,
+        "coordination_bytes": 3121,
+        "evaluations": 36,
+        "allocation_rounds": 1,
+        "active": 0,
+        "waiting": 0,
+        "policy": "urgency",
+        "bypass_limit": 2,
+        "wait_p95": 31,
+        "wait_max": 31,
+        "bypass_max": 5,
+        "bypass_exceeded": 1,
+        "conflicts": 5,
+        "negotiation_messages": 0,
+        "agreements": 0,
+        "arbitrations": 0,
+        "protected_grants": 0,
+        "constraint_violations": 0,
+        "invariant_checks": 42
+      },
+      "policy": "urgency",
+      "bypass_limit": 2
+    },
+    "messages": [
+      {
+        "id": 1,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C1",
+        "type": "TASK_OFFER",
+        "order_id": "O1",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O1",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 100,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 2,
+        "time": 1,
+        "from": "C1",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O1",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 3,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C1",
+        "type": "TASK_COMMIT",
+        "order_id": "O1",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 4,
+        "time": 1,
+        "from": "C1",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O1",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 5,
+        "time": 1,
+        "from": "W1",
+        "to": "C1",
+        "type": "QUEUED",
+        "order_id": "O1",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 6,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C2",
+        "type": "TASK_OFFER",
+        "order_id": "O2",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O2",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 14,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 7,
+        "time": 1,
+        "from": "C2",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O2",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 8,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C2",
+        "type": "TASK_COMMIT",
+        "order_id": "O2",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 9,
+        "time": 1,
+        "from": "C2",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O2",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 10,
+        "time": 1,
+        "from": "W1",
+        "to": "C2",
+        "type": "QUEUED",
+        "order_id": "O2",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 11,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C3",
+        "type": "TASK_OFFER",
+        "order_id": "O3",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O3",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 20,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 12,
+        "time": 1,
+        "from": "C3",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O3",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 13,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C3",
+        "type": "TASK_COMMIT",
+        "order_id": "O3",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 14,
+        "time": 1,
+        "from": "C3",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O3",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 15,
+        "time": 1,
+        "from": "W1",
+        "to": "C3",
+        "type": "QUEUED",
+        "order_id": "O3",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 16,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C4",
+        "type": "TASK_OFFER",
+        "order_id": "O4",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O4",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 26,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 17,
+        "time": 1,
+        "from": "C4",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O4",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 18,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C4",
+        "type": "TASK_COMMIT",
+        "order_id": "O4",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 19,
+        "time": 1,
+        "from": "C4",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O4",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 20,
+        "time": 1,
+        "from": "W1",
+        "to": "C4",
+        "type": "QUEUED",
+        "order_id": "O4",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 21,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C5",
+        "type": "TASK_OFFER",
+        "order_id": "O5",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O5",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 32,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 22,
+        "time": 1,
+        "from": "C5",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O5",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 23,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C5",
+        "type": "TASK_COMMIT",
+        "order_id": "O5",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 24,
+        "time": 1,
+        "from": "C5",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O5",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 25,
+        "time": 1,
+        "from": "W1",
+        "to": "C5",
+        "type": "QUEUED",
+        "order_id": "O5",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 26,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C6",
+        "type": "TASK_OFFER",
+        "order_id": "O6",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O6",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 38,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 27,
+        "time": 1,
+        "from": "C6",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O6",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 28,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C6",
+        "type": "TASK_COMMIT",
+        "order_id": "O6",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 29,
+        "time": 1,
+        "from": "C6",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O6",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 30,
+        "time": 1,
+        "from": "W1",
+        "to": "C6",
+        "type": "QUEUED",
+        "order_id": "O6",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 31,
+        "time": 2,
+        "from": "W1",
+        "to": "C2",
+        "type": "LOAD_START",
+        "order_id": "O2",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 32,
+        "time": 8,
+        "from": "W1",
+        "to": "C2",
+        "type": "LOAD_DONE",
+        "order_id": "O2",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 33,
+        "time": 8,
+        "from": "W1",
+        "to": "C3",
+        "type": "LOAD_START",
+        "order_id": "O3",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 34,
+        "time": 12,
+        "from": "C2",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O2",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 35,
+        "time": 14,
+        "from": "W1",
+        "to": "C3",
+        "type": "LOAD_DONE",
+        "order_id": "O3",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 36,
+        "time": 14,
+        "from": "W1",
+        "to": "C4",
+        "type": "LOAD_START",
+        "order_id": "O4",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 37,
+        "time": 18,
+        "from": "C3",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O3",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 38,
+        "time": 20,
+        "from": "W1",
+        "to": "C4",
+        "type": "LOAD_DONE",
+        "order_id": "O4",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 39,
+        "time": 20,
+        "from": "W1",
+        "to": "C5",
+        "type": "LOAD_START",
+        "order_id": "O5",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 40,
+        "time": 24,
+        "from": "C4",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O4",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 41,
+        "time": 26,
+        "from": "W1",
+        "to": "C5",
+        "type": "LOAD_DONE",
+        "order_id": "O5",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 42,
+        "time": 26,
+        "from": "W1",
+        "to": "C6",
+        "type": "LOAD_START",
+        "order_id": "O6",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 43,
+        "time": 30,
+        "from": "C5",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O5",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 44,
+        "time": 32,
+        "from": "W1",
+        "to": "C6",
+        "type": "LOAD_DONE",
+        "order_id": "O6",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 45,
+        "time": 32,
+        "from": "W1",
+        "to": "C1",
+        "type": "LOAD_START",
+        "order_id": "O1",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 46,
+        "time": 36,
+        "from": "C6",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O6",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 47,
+        "time": 38,
+        "from": "W1",
+        "to": "C1",
+        "type": "LOAD_DONE",
+        "order_id": "O1",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 48,
+        "time": 42,
+        "from": "C1",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O1",
+        "text": "Заказ передан",
+        "data": {}
+      }
+    ],
+    "assignments": [
+      {
+        "time": 1,
+        "courier": "C1",
+        "order": "O1"
+      },
+      {
+        "time": 1,
+        "courier": "C2",
+        "order": "O2"
+      },
+      {
+        "time": 1,
+        "courier": "C3",
+        "order": "O3"
+      },
+      {
+        "time": 1,
+        "courier": "C4",
+        "order": "O4"
+      },
+      {
+        "time": 1,
+        "courier": "C5",
+        "order": "O5"
+      },
+      {
+        "time": 1,
+        "courier": "C6",
+        "order": "O6"
+      }
+    ],
+    "events": [
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O1"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O2"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O3"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O4"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O5"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O6"
+      }
+    ],
+    "decisions": [
+      {
+        "time": 2,
+        "warehouse": "W1",
+        "round": 1,
+        "queue": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "chosen": "C2",
+        "reason": "urgency",
+        "slack": 2,
+        "bids": {},
+        "replies": {}
+      },
+      {
+        "time": 8,
+        "warehouse": "W1",
+        "round": 2,
+        "queue": [
+          "C1",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "chosen": "C3",
+        "reason": "urgency",
+        "slack": 2,
+        "bids": {},
+        "replies": {}
+      },
+      {
+        "time": 14,
+        "warehouse": "W1",
+        "round": 3,
+        "queue": [
+          "C1",
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "chosen": "C4",
+        "reason": "urgency",
+        "slack": 2,
+        "bids": {},
+        "replies": {}
+      },
+      {
+        "time": 20,
+        "warehouse": "W1",
+        "round": 4,
+        "queue": [
+          "C1",
+          "C5",
+          "C6"
+        ],
+        "chosen": "C5",
+        "reason": "urgency",
+        "slack": 2,
+        "bids": {},
+        "replies": {}
+      },
+      {
+        "time": 26,
+        "warehouse": "W1",
+        "round": 5,
+        "queue": [
+          "C1",
+          "C6"
+        ],
+        "chosen": "C6",
+        "reason": "urgency",
+        "slack": 2,
+        "bids": {},
+        "replies": {}
+      },
+      {
+        "time": 32,
+        "warehouse": "W1",
+        "round": 6,
+        "queue": [
+          "C1"
+        ],
+        "chosen": "C1",
+        "reason": "fifo",
+        "slack": 58,
+        "bids": {},
+        "replies": {}
+      }
+    ],
+    "loading_intervals": [
+      {
+        "warehouse": "W1",
+        "courier": "C2",
+        "order": "O2",
+        "start": 2,
+        "end": 8
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C3",
+        "order": "O3",
+        "start": 8,
+        "end": 14
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C4",
+        "order": "O4",
+        "start": 14,
+        "end": 20
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C5",
+        "order": "O5",
+        "start": 20,
+        "end": 26
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C6",
+        "order": "O6",
+        "start": 26,
+        "end": 32
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C1",
+        "order": "O1",
+        "start": 32,
+        "end": 38
+      }
+    ]
+  },
+  "negotiation": {
+    "configuration": {
+      "seed": 42,
+      "mechanism": "centralized",
+      "parameters": {
+        "warehouses": [
+          {
+            "id": "W1",
+            "node": 0,
+            "slots": 1,
+            "loading_minutes": 6
+          }
+        ],
+        "couriers": [
+          {
+            "id": "C1",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C2",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C3",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C4",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C5",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          },
+          {
+            "id": "C6",
+            "node": 0,
+            "capacity": 6,
+            "speed": 1.0
+          }
+        ],
+        "order_count": 6,
+        "arrival_interval": 25,
+        "batch_size": 8,
+        "deadline_min": 35,
+        "deadline_max": 140,
+        "max_weight": 6,
+        "service_minutes": 1
+      },
+      "input_hash": "fa17193d4fe7ee9a9e3529dae48137728af3fcd0b536383099e9c9144a9bab33",
+      "policy": "negotiation",
+      "bypass_limit": 2
+    },
+    "snapshot": {
+      "time": 42,
+      "finished": true,
+      "mechanism": "centralized",
+      "orders": [
+        {
+          "id": "O1",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 100,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C1",
+          "delivered_at": 24,
+          "loading_requested_at": 1,
+          "loading_started_at": 14,
+          "bypasses": 2
+        },
+        {
+          "id": "O2",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 14,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C2",
+          "delivered_at": 12,
+          "loading_requested_at": 1,
+          "loading_started_at": 2,
+          "bypasses": 0
+        },
+        {
+          "id": "O3",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 20,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C3",
+          "delivered_at": 18,
+          "loading_requested_at": 1,
+          "loading_started_at": 8,
+          "bypasses": 0
+        },
+        {
+          "id": "O4",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 26,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C4",
+          "delivered_at": 30,
+          "loading_requested_at": 1,
+          "loading_started_at": 20,
+          "bypasses": 0
+        },
+        {
+          "id": "O5",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 32,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C5",
+          "delivered_at": 36,
+          "loading_requested_at": 1,
+          "loading_started_at": 26,
+          "bypasses": 0
+        },
+        {
+          "id": "O6",
+          "destination": 1,
+          "weight": 1,
+          "release_at": 0,
+          "deadline": 38,
+          "warehouse": "W1",
+          "status": "delivered",
+          "courier": "C6",
+          "delivered_at": 42,
+          "loading_requested_at": 1,
+          "loading_started_at": 32,
+          "bypasses": 0
+        }
+      ],
+      "couriers": [
+        {
+          "id": "C1",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 24,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C2",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 12,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C3",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 18,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C4",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 30,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C5",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 36,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        },
+        {
+          "id": "C6",
+          "capacity": 6,
+          "speed": 1.0,
+          "node": 1,
+          "state": "idle",
+          "order_id": null,
+          "route": [],
+          "edge_remaining": 0.0,
+          "edge_total": 0.0,
+          "until": 42,
+          "distance": 0.8399999999999999,
+          "completed": 1
+        }
+      ],
+      "warehouses": [
+        {
+          "id": "W1",
+          "node": 0,
+          "queue": [],
+          "active": {},
+          "slots": 1,
+          "loading_minutes": 6
+        }
+      ],
+      "metrics": {
+        "delivered": 6,
+        "total": 6,
+        "on_time": 3,
+        "late": 3,
+        "on_time_percent": 50.0,
+        "completion_time": 42,
+        "mean_delivery_time": 27.0,
+        "mean_lateness": 2.0,
+        "loading_wait": 16.0,
+        "distance": 5.04,
+        "messages": 115,
+        "coordination_messages": 85,
+        "wire_bytes": 18867,
+        "coordination_bytes": 14868,
+        "evaluations": 36,
+        "allocation_rounds": 1,
+        "active": 0,
+        "waiting": 0,
+        "policy": "negotiation",
+        "bypass_limit": 2,
+        "wait_p95": 31,
+        "wait_max": 31,
+        "bypass_max": 2,
+        "bypass_exceeded": 0,
+        "conflicts": 5,
+        "negotiation_messages": 67,
+        "agreements": 2,
+        "arbitrations": 1,
+        "protected_grants": 1,
+        "constraint_violations": 0,
+        "invariant_checks": 42
+      },
+      "policy": "negotiation",
+      "bypass_limit": 2
+    },
+    "messages": [
+      {
+        "id": 1,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C1",
+        "type": "TASK_OFFER",
+        "order_id": "O1",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O1",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 100,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 2,
+        "time": 1,
+        "from": "C1",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O1",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 3,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C1",
+        "type": "TASK_COMMIT",
+        "order_id": "O1",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 4,
+        "time": 1,
+        "from": "C1",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O1",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 5,
+        "time": 1,
+        "from": "W1",
+        "to": "C1",
+        "type": "QUEUED",
+        "order_id": "O1",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 6,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C2",
+        "type": "TASK_OFFER",
+        "order_id": "O2",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O2",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 14,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 7,
+        "time": 1,
+        "from": "C2",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O2",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 8,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C2",
+        "type": "TASK_COMMIT",
+        "order_id": "O2",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 9,
+        "time": 1,
+        "from": "C2",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O2",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 10,
+        "time": 1,
+        "from": "W1",
+        "to": "C2",
+        "type": "QUEUED",
+        "order_id": "O2",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 11,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C3",
+        "type": "TASK_OFFER",
+        "order_id": "O3",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O3",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 20,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 12,
+        "time": 1,
+        "from": "C3",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O3",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 13,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C3",
+        "type": "TASK_COMMIT",
+        "order_id": "O3",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 14,
+        "time": 1,
+        "from": "C3",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O3",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 15,
+        "time": 1,
+        "from": "W1",
+        "to": "C3",
+        "type": "QUEUED",
+        "order_id": "O3",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 16,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C4",
+        "type": "TASK_OFFER",
+        "order_id": "O4",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O4",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 26,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 17,
+        "time": 1,
+        "from": "C4",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O4",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 18,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C4",
+        "type": "TASK_COMMIT",
+        "order_id": "O4",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 19,
+        "time": 1,
+        "from": "C4",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O4",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 20,
+        "time": 1,
+        "from": "W1",
+        "to": "C4",
+        "type": "QUEUED",
+        "order_id": "O4",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 21,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C5",
+        "type": "TASK_OFFER",
+        "order_id": "O5",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O5",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 32,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 22,
+        "time": 1,
+        "from": "C5",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O5",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 23,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C5",
+        "type": "TASK_COMMIT",
+        "order_id": "O5",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 24,
+        "time": 1,
+        "from": "C5",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O5",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 25,
+        "time": 1,
+        "from": "W1",
+        "to": "C5",
+        "type": "QUEUED",
+        "order_id": "O5",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 26,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C6",
+        "type": "TASK_OFFER",
+        "order_id": "O6",
+        "text": "Предлагаю выполнить заказ",
+        "data": {
+          "order": {
+            "id": "O6",
+            "destination": 1,
+            "weight": 1,
+            "release_at": 0,
+            "deadline": 38,
+            "warehouse": "W1"
+          }
+        }
+      },
+      {
+        "id": 27,
+        "time": 1,
+        "from": "C6",
+        "to": "dispatcher",
+        "type": "ACCEPT",
+        "order_id": "O6",
+        "text": "Принимаю заказ",
+        "data": {}
+      },
+      {
+        "id": 28,
+        "time": 1,
+        "from": "dispatcher",
+        "to": "C6",
+        "type": "TASK_COMMIT",
+        "order_id": "O6",
+        "text": "Назначение подтверждено",
+        "data": {}
+      },
+      {
+        "id": 29,
+        "time": 1,
+        "from": "C6",
+        "to": "W1",
+        "type": "LOAD_REQUEST",
+        "order_id": "O6",
+        "text": "Запрашиваю погрузку",
+        "data": {}
+      },
+      {
+        "id": 30,
+        "time": 1,
+        "from": "W1",
+        "to": "C6",
+        "type": "QUEUED",
+        "order_id": "O6",
+        "text": "Курьер поставлен в очередь",
+        "data": {}
+      },
+      {
+        "id": 31,
+        "time": 2,
+        "from": "W1",
+        "to": "C1",
+        "type": "SLOT_CFP",
+        "order_id": "O1",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "id": 32,
+        "time": 2,
+        "from": "C1",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O1",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 1,
+          "slack": 88
+        }
+      },
+      {
+        "id": 33,
+        "time": 2,
+        "from": "W1",
+        "to": "C2",
+        "type": "SLOT_CFP",
+        "order_id": "O2",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "id": 34,
+        "time": 2,
+        "from": "C2",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O2",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 1,
+          "slack": 2
+        }
+      },
+      {
+        "id": 35,
+        "time": 2,
+        "from": "W1",
+        "to": "C3",
+        "type": "SLOT_CFP",
+        "order_id": "O3",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "id": 36,
+        "time": 2,
+        "from": "C3",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O3",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 1,
+          "slack": 8
+        }
+      },
+      {
+        "id": 37,
+        "time": 2,
+        "from": "W1",
+        "to": "C4",
+        "type": "SLOT_CFP",
+        "order_id": "O4",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "id": 38,
+        "time": 2,
+        "from": "C4",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O4",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 1,
+          "slack": 14
+        }
+      },
+      {
+        "id": 39,
+        "time": 2,
+        "from": "W1",
+        "to": "C5",
+        "type": "SLOT_CFP",
+        "order_id": "O5",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "id": 40,
+        "time": 2,
+        "from": "C5",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O5",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 1,
+          "slack": 20
+        }
+      },
+      {
+        "id": 41,
+        "time": 2,
+        "from": "W1",
+        "to": "C6",
+        "type": "SLOT_CFP",
+        "order_id": "O6",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 1
+        }
+      },
+      {
+        "id": 42,
+        "time": 2,
+        "from": "C6",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O6",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 1,
+          "slack": 26
+        }
+      },
+      {
+        "id": 43,
+        "time": 2,
+        "from": "W1",
+        "to": "C1",
+        "type": "YIELD_REQUEST",
+        "order_id": "O1",
+        "text": "Предлагаю пропустить срочный заказ",
+        "data": {
+          "round": 1,
+          "candidate": "C2",
+          "projected_start": 8
+        }
+      },
+      {
+        "id": 44,
+        "time": 2,
+        "from": "C1",
+        "to": "W1",
+        "type": "YIELD_ACCEPT",
+        "order_id": "O1",
+        "text": "Уступаю место",
+        "data": {
+          "round": 1,
+          "predicted_finish": 18
+        }
+      },
+      {
+        "id": 45,
+        "time": 2,
+        "from": "W1",
+        "to": "C1",
+        "type": "SLOT_DECISION",
+        "order_id": "O1",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 1,
+          "chosen": "C2",
+          "reason": "agreement"
+        }
+      },
+      {
+        "id": 46,
+        "time": 2,
+        "from": "W1",
+        "to": "C2",
+        "type": "SLOT_DECISION",
+        "order_id": "O2",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 1,
+          "chosen": "C2",
+          "reason": "agreement"
+        }
+      },
+      {
+        "id": 47,
+        "time": 2,
+        "from": "W1",
+        "to": "C3",
+        "type": "SLOT_DECISION",
+        "order_id": "O3",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 1,
+          "chosen": "C2",
+          "reason": "agreement"
+        }
+      },
+      {
+        "id": 48,
+        "time": 2,
+        "from": "W1",
+        "to": "C4",
+        "type": "SLOT_DECISION",
+        "order_id": "O4",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 1,
+          "chosen": "C2",
+          "reason": "agreement"
+        }
+      },
+      {
+        "id": 49,
+        "time": 2,
+        "from": "W1",
+        "to": "C5",
+        "type": "SLOT_DECISION",
+        "order_id": "O5",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 1,
+          "chosen": "C2",
+          "reason": "agreement"
+        }
+      },
+      {
+        "id": 50,
+        "time": 2,
+        "from": "W1",
+        "to": "C6",
+        "type": "SLOT_DECISION",
+        "order_id": "O6",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 1,
+          "chosen": "C2",
+          "reason": "agreement"
+        }
+      },
+      {
+        "id": 51,
+        "time": 2,
+        "from": "W1",
+        "to": "C2",
+        "type": "LOAD_START",
+        "order_id": "O2",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 52,
+        "time": 8,
+        "from": "W1",
+        "to": "C2",
+        "type": "LOAD_DONE",
+        "order_id": "O2",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 53,
+        "time": 8,
+        "from": "W1",
+        "to": "C1",
+        "type": "SLOT_CFP",
+        "order_id": "O1",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "id": 54,
+        "time": 8,
+        "from": "C1",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O1",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 2,
+          "slack": 82
+        }
+      },
+      {
+        "id": 55,
+        "time": 8,
+        "from": "W1",
+        "to": "C3",
+        "type": "SLOT_CFP",
+        "order_id": "O3",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "id": 56,
+        "time": 8,
+        "from": "C3",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O3",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 2,
+          "slack": 2
+        }
+      },
+      {
+        "id": 57,
+        "time": 8,
+        "from": "W1",
+        "to": "C4",
+        "type": "SLOT_CFP",
+        "order_id": "O4",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "id": 58,
+        "time": 8,
+        "from": "C4",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O4",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 2,
+          "slack": 8
+        }
+      },
+      {
+        "id": 59,
+        "time": 8,
+        "from": "W1",
+        "to": "C5",
+        "type": "SLOT_CFP",
+        "order_id": "O5",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "id": 60,
+        "time": 8,
+        "from": "C5",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O5",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 2,
+          "slack": 14
+        }
+      },
+      {
+        "id": 61,
+        "time": 8,
+        "from": "W1",
+        "to": "C6",
+        "type": "SLOT_CFP",
+        "order_id": "O6",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 2
+        }
+      },
+      {
+        "id": 62,
+        "time": 8,
+        "from": "C6",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O6",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 2,
+          "slack": 20
+        }
+      },
+      {
+        "id": 63,
+        "time": 8,
+        "from": "W1",
+        "to": "C1",
+        "type": "YIELD_REQUEST",
+        "order_id": "O1",
+        "text": "Предлагаю пропустить срочный заказ",
+        "data": {
+          "round": 2,
+          "candidate": "C3",
+          "projected_start": 14
+        }
+      },
+      {
+        "id": 64,
+        "time": 8,
+        "from": "C1",
+        "to": "W1",
+        "type": "YIELD_ACCEPT",
+        "order_id": "O1",
+        "text": "Уступаю место",
+        "data": {
+          "round": 2,
+          "predicted_finish": 24
+        }
+      },
+      {
+        "id": 65,
+        "time": 8,
+        "from": "W1",
+        "to": "C1",
+        "type": "SLOT_DECISION",
+        "order_id": "O1",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 2,
+          "chosen": "C3",
+          "reason": "agreement"
+        }
+      },
+      {
+        "id": 66,
+        "time": 8,
+        "from": "W1",
+        "to": "C3",
+        "type": "SLOT_DECISION",
+        "order_id": "O3",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 2,
+          "chosen": "C3",
+          "reason": "agreement"
+        }
+      },
+      {
+        "id": 67,
+        "time": 8,
+        "from": "W1",
+        "to": "C4",
+        "type": "SLOT_DECISION",
+        "order_id": "O4",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 2,
+          "chosen": "C3",
+          "reason": "agreement"
+        }
+      },
+      {
+        "id": 68,
+        "time": 8,
+        "from": "W1",
+        "to": "C5",
+        "type": "SLOT_DECISION",
+        "order_id": "O5",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 2,
+          "chosen": "C3",
+          "reason": "agreement"
+        }
+      },
+      {
+        "id": 69,
+        "time": 8,
+        "from": "W1",
+        "to": "C6",
+        "type": "SLOT_DECISION",
+        "order_id": "O6",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 2,
+          "chosen": "C3",
+          "reason": "agreement"
+        }
+      },
+      {
+        "id": 70,
+        "time": 8,
+        "from": "W1",
+        "to": "C3",
+        "type": "LOAD_START",
+        "order_id": "O3",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 71,
+        "time": 12,
+        "from": "C2",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O2",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 72,
+        "time": 14,
+        "from": "W1",
+        "to": "C3",
+        "type": "LOAD_DONE",
+        "order_id": "O3",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 73,
+        "time": 14,
+        "from": "W1",
+        "to": "C1",
+        "type": "SLOT_CFP",
+        "order_id": "O1",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 3
+        }
+      },
+      {
+        "id": 74,
+        "time": 14,
+        "from": "C1",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O1",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 3,
+          "slack": 76
+        }
+      },
+      {
+        "id": 75,
+        "time": 14,
+        "from": "W1",
+        "to": "C4",
+        "type": "SLOT_CFP",
+        "order_id": "O4",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 3
+        }
+      },
+      {
+        "id": 76,
+        "time": 14,
+        "from": "C4",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O4",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 3,
+          "slack": 2
+        }
+      },
+      {
+        "id": 77,
+        "time": 14,
+        "from": "W1",
+        "to": "C5",
+        "type": "SLOT_CFP",
+        "order_id": "O5",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 3
+        }
+      },
+      {
+        "id": 78,
+        "time": 14,
+        "from": "C5",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O5",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 3,
+          "slack": 8
+        }
+      },
+      {
+        "id": 79,
+        "time": 14,
+        "from": "W1",
+        "to": "C6",
+        "type": "SLOT_CFP",
+        "order_id": "O6",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 3
+        }
+      },
+      {
+        "id": 80,
+        "time": 14,
+        "from": "C6",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O6",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 3,
+          "slack": 14
+        }
+      },
+      {
+        "id": 81,
+        "time": 14,
+        "from": "W1",
+        "to": "arbiter",
+        "type": "ARBITRATION_REQUEST",
+        "order_id": "",
+        "text": "Нужен арбитраж",
+        "data": {
+          "round": 3,
+          "queue": [
+            "C1",
+            "C4",
+            "C5",
+            "C6"
+          ],
+          "refusals": []
+        }
+      },
+      {
+        "id": 82,
+        "time": 14,
+        "from": "arbiter",
+        "to": "W1",
+        "type": "ARBITRATION_DECISION",
+        "order_id": "O1",
+        "text": "Решение арбитра",
+        "data": {
+          "round": 3,
+          "chosen": "C1",
+          "reason": "bypass_limit"
+        }
+      },
+      {
+        "id": 83,
+        "time": 14,
+        "from": "W1",
+        "to": "C1",
+        "type": "SLOT_DECISION",
+        "order_id": "O1",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 3,
+          "chosen": "C1",
+          "reason": "bypass_limit"
+        }
+      },
+      {
+        "id": 84,
+        "time": 14,
+        "from": "W1",
+        "to": "C4",
+        "type": "SLOT_DECISION",
+        "order_id": "O4",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 3,
+          "chosen": "C1",
+          "reason": "bypass_limit"
+        }
+      },
+      {
+        "id": 85,
+        "time": 14,
+        "from": "W1",
+        "to": "C5",
+        "type": "SLOT_DECISION",
+        "order_id": "O5",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 3,
+          "chosen": "C1",
+          "reason": "bypass_limit"
+        }
+      },
+      {
+        "id": 86,
+        "time": 14,
+        "from": "W1",
+        "to": "C6",
+        "type": "SLOT_DECISION",
+        "order_id": "O6",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 3,
+          "chosen": "C1",
+          "reason": "bypass_limit"
+        }
+      },
+      {
+        "id": 87,
+        "time": 14,
+        "from": "W1",
+        "to": "C1",
+        "type": "LOAD_START",
+        "order_id": "O1",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 88,
+        "time": 18,
+        "from": "C3",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O3",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 89,
+        "time": 20,
+        "from": "W1",
+        "to": "C1",
+        "type": "LOAD_DONE",
+        "order_id": "O1",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 90,
+        "time": 20,
+        "from": "W1",
+        "to": "C4",
+        "type": "SLOT_CFP",
+        "order_id": "O4",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 4
+        }
+      },
+      {
+        "id": 91,
+        "time": 20,
+        "from": "C4",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O4",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 4,
+          "slack": -4
+        }
+      },
+      {
+        "id": 92,
+        "time": 20,
+        "from": "W1",
+        "to": "C5",
+        "type": "SLOT_CFP",
+        "order_id": "O5",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 4
+        }
+      },
+      {
+        "id": 93,
+        "time": 20,
+        "from": "C5",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O5",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 4,
+          "slack": 2
+        }
+      },
+      {
+        "id": 94,
+        "time": 20,
+        "from": "W1",
+        "to": "C6",
+        "type": "SLOT_CFP",
+        "order_id": "O6",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 4
+        }
+      },
+      {
+        "id": 95,
+        "time": 20,
+        "from": "C6",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O6",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 4,
+          "slack": 8
+        }
+      },
+      {
+        "id": 96,
+        "time": 20,
+        "from": "W1",
+        "to": "C4",
+        "type": "SLOT_DECISION",
+        "order_id": "O4",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 4,
+          "chosen": "C4",
+          "reason": "priority"
+        }
+      },
+      {
+        "id": 97,
+        "time": 20,
+        "from": "W1",
+        "to": "C5",
+        "type": "SLOT_DECISION",
+        "order_id": "O5",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 4,
+          "chosen": "C4",
+          "reason": "priority"
+        }
+      },
+      {
+        "id": 98,
+        "time": 20,
+        "from": "W1",
+        "to": "C6",
+        "type": "SLOT_DECISION",
+        "order_id": "O6",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 4,
+          "chosen": "C4",
+          "reason": "priority"
+        }
+      },
+      {
+        "id": 99,
+        "time": 20,
+        "from": "W1",
+        "to": "C4",
+        "type": "LOAD_START",
+        "order_id": "O4",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 100,
+        "time": 24,
+        "from": "C1",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O1",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 101,
+        "time": 26,
+        "from": "W1",
+        "to": "C4",
+        "type": "LOAD_DONE",
+        "order_id": "O4",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 102,
+        "time": 26,
+        "from": "W1",
+        "to": "C5",
+        "type": "SLOT_CFP",
+        "order_id": "O5",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 5
+        }
+      },
+      {
+        "id": 103,
+        "time": 26,
+        "from": "C5",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O5",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 5,
+          "slack": -4
+        }
+      },
+      {
+        "id": 104,
+        "time": 26,
+        "from": "W1",
+        "to": "C6",
+        "type": "SLOT_CFP",
+        "order_id": "O6",
+        "text": "Оценить срочность погрузки",
+        "data": {
+          "round": 5
+        }
+      },
+      {
+        "id": 105,
+        "time": 26,
+        "from": "C6",
+        "to": "W1",
+        "type": "SLOT_BID",
+        "order_id": "O6",
+        "text": "Сообщаю запас времени",
+        "data": {
+          "round": 5,
+          "slack": 2
+        }
+      },
+      {
+        "id": 106,
+        "time": 26,
+        "from": "W1",
+        "to": "C5",
+        "type": "SLOT_DECISION",
+        "order_id": "O5",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 5,
+          "chosen": "C5",
+          "reason": "priority"
+        }
+      },
+      {
+        "id": 107,
+        "time": 26,
+        "from": "W1",
+        "to": "C6",
+        "type": "SLOT_DECISION",
+        "order_id": "O6",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 5,
+          "chosen": "C5",
+          "reason": "priority"
+        }
+      },
+      {
+        "id": 108,
+        "time": 26,
+        "from": "W1",
+        "to": "C5",
+        "type": "LOAD_START",
+        "order_id": "O5",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 109,
+        "time": 30,
+        "from": "C4",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O4",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 110,
+        "time": 32,
+        "from": "W1",
+        "to": "C5",
+        "type": "LOAD_DONE",
+        "order_id": "O5",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 111,
+        "time": 32,
+        "from": "W1",
+        "to": "C6",
+        "type": "SLOT_DECISION",
+        "order_id": "O6",
+        "text": "Очередной доступ к погрузке определён",
+        "data": {
+          "round": 6,
+          "chosen": "C6",
+          "reason": "fifo"
+        }
+      },
+      {
+        "id": 112,
+        "time": 32,
+        "from": "W1",
+        "to": "C6",
+        "type": "LOAD_START",
+        "order_id": "O6",
+        "text": "Погрузка началась",
+        "data": {}
+      },
+      {
+        "id": 113,
+        "time": 36,
+        "from": "C5",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O5",
+        "text": "Заказ передан",
+        "data": {}
+      },
+      {
+        "id": 114,
+        "time": 38,
+        "from": "W1",
+        "to": "C6",
+        "type": "LOAD_DONE",
+        "order_id": "O6",
+        "text": "Погрузка завершена",
+        "data": {}
+      },
+      {
+        "id": 115,
+        "time": 42,
+        "from": "C6",
+        "to": "dispatcher",
+        "type": "DELIVERED",
+        "order_id": "O6",
+        "text": "Заказ передан",
+        "data": {}
+      }
+    ],
+    "assignments": [
+      {
+        "time": 1,
+        "courier": "C1",
+        "order": "O1"
+      },
+      {
+        "time": 1,
+        "courier": "C2",
+        "order": "O2"
+      },
+      {
+        "time": 1,
+        "courier": "C3",
+        "order": "O3"
+      },
+      {
+        "time": 1,
+        "courier": "C4",
+        "order": "O4"
+      },
+      {
+        "time": 1,
+        "courier": "C5",
+        "order": "O5"
+      },
+      {
+        "time": 1,
+        "courier": "C6",
+        "order": "O6"
+      }
+    ],
+    "events": [
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O1"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O2"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O3"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O4"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O5"
+      },
+      {
+        "time": 0,
+        "type": "ORDER_ARRIVAL",
+        "order_id": "O6"
+      }
+    ],
+    "decisions": [
+      {
+        "time": 2,
+        "warehouse": "W1",
+        "round": 1,
+        "queue": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "chosen": "C2",
+        "reason": "agreement",
+        "slack": 2,
+        "bids": {
+          "C1": 88,
+          "C2": 2,
+          "C3": 8,
+          "C4": 14,
+          "C5": 20,
+          "C6": 26
+        },
+        "replies": {
+          "C1": true
+        }
+      },
+      {
+        "time": 8,
+        "warehouse": "W1",
+        "round": 2,
+        "queue": [
+          "C1",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "chosen": "C3",
+        "reason": "agreement",
+        "slack": 2,
+        "bids": {
+          "C1": 82,
+          "C3": 2,
+          "C4": 8,
+          "C5": 14,
+          "C6": 20
+        },
+        "replies": {
+          "C1": true
+        }
+      },
+      {
+        "time": 14,
+        "warehouse": "W1",
+        "round": 3,
+        "queue": [
+          "C1",
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "chosen": "C1",
+        "reason": "bypass_limit",
+        "slack": 76,
+        "bids": {
+          "C1": 76,
+          "C4": 2,
+          "C5": 8,
+          "C6": 14
+        },
+        "replies": {}
+      },
+      {
+        "time": 20,
+        "warehouse": "W1",
+        "round": 4,
+        "queue": [
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "chosen": "C4",
+        "reason": "priority",
+        "slack": -4,
+        "bids": {
+          "C4": -4,
+          "C5": 2,
+          "C6": 8
+        },
+        "replies": {}
+      },
+      {
+        "time": 26,
+        "warehouse": "W1",
+        "round": 5,
+        "queue": [
+          "C5",
+          "C6"
+        ],
+        "chosen": "C5",
+        "reason": "priority",
+        "slack": -4,
+        "bids": {
+          "C5": -4,
+          "C6": 2
+        },
+        "replies": {}
+      },
+      {
+        "time": 32,
+        "warehouse": "W1",
+        "round": 6,
+        "queue": [
+          "C6"
+        ],
+        "chosen": "C6",
+        "reason": "fifo",
+        "slack": -4,
+        "bids": {},
+        "replies": {}
+      }
+    ],
+    "loading_intervals": [
+      {
+        "warehouse": "W1",
+        "courier": "C2",
+        "order": "O2",
+        "start": 2,
+        "end": 8
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C3",
+        "order": "O3",
+        "start": 8,
+        "end": 14
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C1",
+        "order": "O1",
+        "start": 14,
+        "end": 20
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C4",
+        "order": "O4",
+        "start": 20,
+        "end": 26
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C5",
+        "order": "O5",
+        "start": 26,
+        "end": 32
+      },
+      {
+        "warehouse": "W1",
+        "courier": "C6",
+        "order": "O6",
+        "start": 32,
+        "end": 38
+      }
+    ]
+  }
+}

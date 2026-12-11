@@ -1,0 +1,142 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "runs": 420,
+  "cases": {
+    "clean": "Без воздействий",
+    "false_delivery": "Ложная доставка",
+    "replay_start": "Повтор команды погрузки",
+    "lost_notice": "Потеря уведомления",
+    "arbiter_outage": "Недоступность арбитра",
+    "forged_authority": "Подмена полномочий",
+    "permanent_loss": "Постоянная потеря связи"
+  },
+  "source_sha256": "4f9217d1e86836e76dc91ad01235afdc0640bf2eb908811703c63b93fc344c7d",
+  "workload": "burst",
+  "orders": 64,
+  "allocation": "centralized_hungarian",
+  "loading_policy": "negotiation",
+  "bypass_limit": 2,
+  "retry_interval": 3,
+  "max_attempts": 3,
+  "arbiter_outage_minutes": 30,
+  "time_limit": 2000,
+  "step_minutes": 1,
+  "normal_message_delay": 0,
+  "status_counts": [
+    {
+      "case": "clean",
+      "protected": 0,
+      "status": "complete",
+      "count": 30
+    },
+    {
+      "case": "clean",
+      "protected": 1,
+      "status": "complete",
+      "count": 30
+    },
+    {
+      "case": "false_delivery",
+      "protected": 0,
+      "status": "fail_stop",
+      "count": 30
+    },
+    {
+      "case": "false_delivery",
+      "protected": 1,
+      "status": "complete",
+      "count": 30
+    },
+    {
+      "case": "replay_start",
+      "protected": 0,
+      "status": "fail_stop",
+      "count": 30
+    },
+    {
+      "case": "replay_start",
+      "protected": 1,
+      "status": "complete",
+      "count": 30
+    },
+    {
+      "case": "lost_notice",
+      "protected": 0,
+      "status": "fail_stop",
+      "count": 30
+    },
+    {
+      "case": "lost_notice",
+      "protected": 1,
+      "status": "complete",
+      "count": 30
+    },
+    {
+      "case": "arbiter_outage",
+      "protected": 0,
+      "status": "fail_stop",
+      "count": 30
+    },
+    {
+      "case": "arbiter_outage",
+      "protected": 1,
+      "status": "complete",
+      "count": 30
+    },
+    {
+      "case": "forged_authority",
+      "protected": 0,
+      "status": "fail_stop",
+      "count": 30
+    },
+    {
+      "case": "forged_authority",
+      "protected": 1,
+      "status": "complete",
+      "count": 30
+    },
+    {
+      "case": "permanent_loss",
+      "protected": 0,
+      "status": "fail_stop",
+      "count": 30
+    },
+    {
+      "case": "permanent_loss",
+      "protected": 1,
+      "status": "degraded",
+      "count": 30
+    }
+  ]
+}
