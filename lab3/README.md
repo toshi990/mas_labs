@@ -101,23 +101,3 @@ python3 -m unittest discover -s tests -v
 ```
 
 Проверяются уступки, отказ и арбитраж, защита после лимита обгонов, устаревшие и повторные ответы, работа нескольких мест, одинаковые входы, воспроизводимость и полное завершение сценариев.
-
-## Отчёт
-
-[PDF](docs/report_lr3.pdf) · [Исходник LaTeX](docs/report_lr3.tex)
-
-Для повторного построения рисунков и таблиц:
-
-```bash
-python3 -m pip install -r requirements-report.txt
-python3 tools/make_figures.py
-python3 tools/build_report.py --tables-only
-```
-
-Для сборки PDF нужен Tectonic или XeLaTeX, а также шрифты Times New Roman, Arial и Menlo:
-
-```bash
-python3 tools/build_report.py
-```
-
-Для переносаимого набора без указанных шрифтов в преамбуле можно заменить их на установленные шрифты с поддержкой кириллицы. Это относится только к сборке отчёта; выполнение программы от шрифтов не зависит.

@@ -134,17 +134,3 @@ python3 -m unittest discover -s tests -v
 ```
 
 Проверяются совпадение штатного поведения с ЛР3, отклонение ложного отчёта до изменения заказа, защита от повторов, потеря уведомления и подтверждения, предел попыток, изоляция, резервный режим, подмена полномочий, воспроизводимость и сохранение трассы через консольный запуск.
-
-## Отчёт
-
-[PDF](docs/report_lr4.pdf) · [Исходник LaTeX](docs/report_lr4.tex)
-
-Повторная сборка рисунков, таблиц и PDF:
-
-```bash
-python3 -m pip install -r requirements-report.txt
-python3 tools/make_figures.py
-python3 tools/build_report.py
-```
-
-Для сборки PDF нужен Tectonic или XeLaTeX и шрифты Times New Roman, Arial и Menlo. Для одной генерации таблиц используется `python3 tools/build_report.py --tables-only`. На выполнение системы зависимости отчёта не влияют.
